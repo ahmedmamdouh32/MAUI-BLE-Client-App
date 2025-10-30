@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MobileAppBLE.Navigation"
+             Title="Navigation">
+    <ScrollView>
+        <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto" ColumnDefinitions="*,*"  Margin="20,0,20,0" >
+
+            <Button Grid.Row = "0" Grid.Column = "1"
+             ImageSource="btn_vibrate.png"
+             HorizontalOptions="End"
+             Padding="0"
+             BackgroundColor="Transparent"
+             Margin = "0,30,0,150"
+             WidthRequest = "30"
+             x:Name = "btn_vibration"
+             Clicked="btn_vibrate_clicked"
+     />
+
+            <Button Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" 
+             Margin="2,0,2,5"
+             HeightRequest="100"
+             BackgroundColor="#6eb1e0"
+             ImageSource="btn_up_white.png"
+             x:Name="btn_up"
+             Pressed="btn_up_Pressed"
+             Released="btn_up_Released"
+         />
+
+            <Button Grid.Row="2" Grid.Column="0" Margin="2,0,3,0"
+                 HeightRequest="100"
+                 BackgroundColor="#6eb1e0"
+                 ImageSource="btn_left_white.png"
+                 x:Name="btn_left"
+                 Pressed="btn_left_Pressed"
+                 Released="btn_left_Released"
+                 Visual="Material"
+         />
+
+            <Button Grid.Row="2" Grid.Column="1" Margin="3,0,2,0"
+                 HeightRequest="100"
+                 BackgroundColor="#6eb1e0"
+                 ImageSource="btn_right_white.png"
+                 x:Name="btn_right"
+                 Pressed="btn_right_Pressed"
+                 Released="btn_right_Released"
+                 Visual="Default"
+         />
+
+            <Button Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2"
+                 Margin="2,5,2,0"
+                 HeightRequest="100" 
+                 BackgroundColor="#6eb1e0"
+                 ImageSource="btn_down_white.png"
+                 x:Name="btn_down"
+                 Pressed="btn_down_Pressed"
+                 Released="btn_down_Released"
+                 Visual="CommonStates"
+         />
+
+        </Grid>
+    </ScrollView>
+</ContentPage>

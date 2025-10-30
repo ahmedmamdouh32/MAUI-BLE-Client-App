@@ -1,0 +1,13 @@
+﻿install the communitytoolkit maui version 9.0.0
+download Plugin.BLE version 3.1.0
+install ZXing.Net.Maui.Controls version 0.4.0
+
+open Platform/Android/Properties/AndroidManifest.xml
+and add the following permissions inside the <manifest> tag:
+	<uses-permission android:name="android.permission.BLUETOOTH" />
+	<uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+	<uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+	<uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+	<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+	<uses-permission android:name="android.permission.CAMERA" />
+	<uses-permission android:name="android.permission.VIBRATE" />

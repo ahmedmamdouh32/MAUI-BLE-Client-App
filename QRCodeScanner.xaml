@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MobileAppBLE.QRCodeScanner"
+             xmlns:zxing="clr-namespace:ZXing.Net.Maui.Controls;assembly=ZXing.Net.MAUI.Controls"
+             >
+    <VerticalStackLayout>
+        <zxing:CameraBarcodeReaderView 
+         x:Name="barcodeReader"
+         BarcodesDetected="barcodeReader_BarcodesDetected"
+         WidthRequest="200"
+         Background="Red"
+         VerticalOptions="Center" 
+         HorizontalOptions="Center"
+         Margin="0,50,0,0"
+         />
+
+        <!--Text="Scan Your Smart Cart"-->
+        <Label 
+         Text="Scan Your Smart Cart"
+         VerticalOptions="Center" 
+         HorizontalOptions="Center"
+         FontSize="18"
+         Margin="0,60,0,0"
+         />
+
+        <Label 
+            Text="to Connect"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+            FontSize="18"/>
+
+
+        <!--Clicked="Readagain_clicked"-->
+
+
+
+
+    </VerticalStackLayout>
+</ContentPage>
